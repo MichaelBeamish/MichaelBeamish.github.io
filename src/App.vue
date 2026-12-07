@@ -51,7 +51,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeyDown))
   <iframe
     class="world"
     :src="CREATURE_WORLD_URL"
-    title="The Ink Tank — a living tide pool of curious creatures"
+    title="The Ink Tank: a living tide pool of curious creatures"
     :inert="screenUp || undefined"
     :tabindex="screenUp ? -1 : 0"
   />

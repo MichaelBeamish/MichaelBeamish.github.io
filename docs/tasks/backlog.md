@@ -15,6 +15,7 @@ Status: `todo` · `planned` · `in-progress` · `done` · `dropped`. One task at
 | 9 | A "Last updated" footer from the latest commit date, plus a "Source on GitHub" link | done |
 | 10 | Résumé link: "Résumé (PDF)" in About and Contact (a phone-free PDF in `public/`); About wording matches the résumé | done |
 | 11 | Link previews (Open Graph image and tags); "Software Engineer — Frontend" in the title, preview and About | done |
+| 12 | Copy edit: natural, grammatical wording across the site; "Frontend Software Engineer" everywhere (incl. the card) | done |
 
 ### 1. Spike: the screen over Creature World — approved 2026-11-22
 Answer one question cheaply: **does the feel work?** A full-screen iframe of the live Creature World; a frosted,
