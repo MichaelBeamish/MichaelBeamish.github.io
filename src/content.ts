@@ -52,17 +52,17 @@ export interface Job {
 export const PROFILE = {
   name: 'Michael Beamish',
   greeting: "Hi, I'm Mike.",
-  role: 'Software Engineer — Frontend · Vue.js · JavaScript & TypeScript',
+  role: 'Frontend Software Engineer · Vue.js, JavaScript, and TypeScript',
   photo: profilePhoto,
   photoAlt: 'Mike Beamish smiling outdoors, with pine trees and mountains behind him',
   about: [
-    "I build web apps people enjoy using. Since 2019 I've written production Vue.js — most of it for " +
-      "MicrochipDirect, Microchip Technology's online store, where I helped move the whole frontend from legacy .NET " +
-      'to Vue and built its product comparison tool.',
-    'In 2022 I stepped away from software to raise my kids. Now I’m back and building again: The Ink Tank — the ' +
-      'little world living behind this page — and this site are my first projects since, made with Vue 3, strict ' +
-      'TypeScript, Vitest and a CI + pull-request workflow, with Claude Code as my pair programmer.',
-    "I'm open to frontend and full-stack roles — remote or relocation.",
+    "I build web apps that people enjoy using. I've been writing production Vue.js since 2019, mostly for " +
+      "MicrochipDirect, Microchip Technology's online store. There I helped move the entire frontend from legacy " +
+      '.NET to Vue, and I built its product comparison tool.',
+    "In 2022 I stepped away from software to raise my kids. Now I'm back. This site and The Ink Tank (the tide " +
+      'pool you can see behind this page) are my first projects since returning. I built them with Vue 3, strict ' +
+      'TypeScript, Vitest, and a pull-request workflow with CI, using Claude Code as my pair programmer.',
+    "I'm open to frontend and full-stack roles, and I'm happy to work remotely or relocate.",
   ],
 }
 
@@ -73,10 +73,10 @@ export const PROFILE = {
 export const FEATURED: Project = {
   title: 'The Ink Tank',
   description:
-    'A tiny living tide pool in the browser. Furry, octopus-like creatures with personalities — curious, shy, ' +
-    'friendly or grumpy — notice your cursor and each react in their own way. Boop them, feed them shrimp, drop in ' +
-    "toys, dress them up. It's the world behind this page.",
-  challenge: "Challenge: Cheer up the grumpy one. (They don't love being shaken.)",
+    "A tiny tide pool that lives in your browser. It's full of furry, octopus-like creatures, each with its own " +
+    'personality: curious, shy, friendly, or grumpy. They notice your cursor and react in their own way. You can ' +
+    "boop them, feed them shrimp, toss in toys, and dress them up. It's also the world living behind this page.",
+  challenge: "Challenge: cheer up the grumpy one. (Hint: they don't like being shaken.)",
   stack: ['Vue 3', 'TypeScript', 'Canvas 2D', 'Web Audio', 'Vitest', 'GitHub Actions'],
   links: [
     {
@@ -89,8 +89,8 @@ export const FEATURED: Project = {
 }
 
 export const EARLY_PROJECTS_INTRO =
-  'Student projects from Galvanize, built before my first software job — and long before AI pair programmers. ' +
-  "Rough around the edges, but I'm still proud of them."
+  'I built these as a student at Galvanize, before my first software job and long before AI pair programmers. ' +
+  "They're rough around the edges, but I'm still proud of them."
 
 /**
  * The 2018–19 Galvanize projects (from the 2019 portfolio). Their old live demos no longer run, so each links to the
@@ -101,8 +101,8 @@ export const EARLY_PROJECTS: Project[] = [
   {
     title: 'Love Letter',
     description:
-      'My favorite. On our breaks at Galvanize we played the card game Love Letter, so I built it so we could ' +
-      'play online.',
+      'My favorite. During breaks at Galvanize we played the card game Love Letter, so I built an online ' +
+      'version we could all play.',
     stack: ['React', 'Redux', 'Firebase'],
     links: [
       { label: 'Watch the demo (4:37)', href: 'https://youtu.be/pt1HOM-q53g', icon: 'play' },
@@ -118,7 +118,8 @@ export const EARLY_PROJECTS: Project[] = [
   },
   {
     title: 'Battleship',
-    description: 'My third-quarter project at Galvanize: the classic game, two players, online.',
+    description:
+      'My third-quarter project at Galvanize: the classic board game, rebuilt for two players online.',
     stack: ['React', 'Redux', 'Firebase', 'Materialize'],
     links: [
       { label: 'Watch the demo (5:08)', href: 'https://youtu.be/XMg4Y0VVmyI', icon: 'play' },
@@ -131,7 +132,7 @@ export const EARLY_PROJECTS: Project[] = [
   {
     title: 'Backpack App',
     description:
-      'Our second-quarter group project: an app that keeps track of who is bringing what on a camping trip.',
+      "Our second-quarter group project, an app that keeps track of who's bringing what on a camping trip.",
     stack: ['Node.js', 'Express', 'PostgreSQL', 'Bootstrap'],
     links: [
       { label: 'Watch the demo (6:32)', href: 'https://youtu.be/ZEuZAw5rHDY', icon: 'play' },
@@ -144,7 +145,8 @@ export const EARLY_PROJECTS: Project[] = [
   {
     title: 'Satellite Tracker',
     description:
-      'My first project at Galvanize: live satellite positions on a map, from several public APIs.',
+      'My first project at Galvanize. It shows where satellites are right now on a world map, using data from ' +
+      'several public APIs.',
     stack: ['Node.js', 'Axios', 'Bootstrap'],
     links: [
       { label: 'Watch the demo (3:31)', href: 'https://youtu.be/HotoO9cmhHY', icon: 'play' },
@@ -162,37 +164,37 @@ export const EXPERIENCE: Job[] = [
     company: 'DocuPet (remote)',
     dates: 'Aug 2021 – Apr 2022',
     points: [
-      'Built and maintained Vue.js single-page apps with real-time data streams and REST/GraphQL APIs, working ' +
-        'closely with backend engineers.',
+      'Built and maintained Vue.js single-page apps that used real-time data streams and REST and GraphQL APIs, ' +
+        'working closely with the backend engineers.',
     ],
   },
   {
     role: 'Software Engineer',
-    company: 'Microchip Technology — MicrochipDirect',
+    company: 'Microchip Technology (MicrochipDirect)',
     dates: 'Nov 2019 – Aug 2021',
     points: [
-      'Helped migrate the whole storefront from legacy .NET to Vue.js: product pages, faceted search filters and ' +
-        'site navigation.',
-      'Built the core of an interactive product comparison tool: side-by-side specs, matching-spec highlights, a ' +
-        'differences-only view and add-to-cart.',
-      'Defined the API contracts for it with a distributed backend team, then integrated them.',
-      'Became the primary frontend contact: trained a junior developer and reviewed frontend code before release ' +
-        '(fully remote for the last 18 months).',
+      'Helped migrate the entire storefront from legacy .NET to Vue.js, including product pages, faceted search ' +
+        'filters, and site navigation.',
+      'Built the core of an interactive product comparison tool with side-by-side specs, highlighted matching ' +
+        'specs, a differences-only view, and add-to-cart.',
+      "Defined the tool's API contracts with a distributed backend team, then integrated them.",
+      'Became the main frontend point of contact, training a junior developer and reviewing frontend code before ' +
+        'each release. Fully remote for the last 18 months.',
     ],
   },
   {
     role: 'Associate Engineer',
-    company: 'Microchip Technology — MicrochipDirect',
+    company: 'Microchip Technology (MicrochipDirect)',
     dates: 'Mar 2019 – Nov 2019',
     points: [
-      'Converted legacy .NET features to Vue.js, added inline form validation and fixed storefront defects.',
+      'Converted legacy .NET features to Vue.js, added inline form validation, and fixed storefront bugs.',
     ],
   },
 ]
 
 export const EDUCATION = [
-  'Galvanize — Web Development Immersive, 2019',
-  'Tech Talent South — Full-Stack Web Development, 2018',
+  'Web Development Immersive, Galvanize (2019)',
+  'Full-Stack Web Development, Tech Talent South (2018)',
 ]
 
 /** Shown on the page (with a Copy button) — not everyone has a mail app set up for `mailto:` links. */

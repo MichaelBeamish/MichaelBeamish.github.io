@@ -165,7 +165,7 @@ onBeforeUnmount(() => clearTimeout(resetTimer))
 
     <section id="contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Contact</h2>
-      <p>The best way to reach me is email — I'd love to hear from you.</p>
+      <p>Email is the best way to reach me. I'd love to hear from you.</p>
       <div class="email">
         <a :href="`mailto:${EMAIL}`" class="email-link">
           <LinkIcon name="mail" />

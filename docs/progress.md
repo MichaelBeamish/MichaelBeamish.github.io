@@ -2,6 +2,16 @@
 
 Newest first. One entry per verified task or significant decision.
 
+## 2026-12-07 — Task #12 done: copy edit, and "Frontend Software Engineer"
+- Every visible line reworded to read naturally: em dashes replaced by periods, commas, colons or parentheses;
+  Oxford commas; straight apostrophes throughout; résumé-style bullets made consistent. No facts changed.
+- Title (owner's decision, replacing #11's): **"Frontend Software Engineer"** in the tab title
+  ("Michael Beamish | Frontend Software Engineer"), the link-preview tags, the About tagline and the card. The card
+  (`public/og-image.jpg`) was re-rendered from `docs/og-card/`; its footer line now says "A portfolio with residents 🐙".
+- Kept on purpose: en dashes in date ranges, two `·` separators, and the dash in screen-reader-only link labels.
+- Verified: 18 tests; all five checks; the built page and the new card checked visually in Chrome.
+  After the deploy, refresh LinkedIn's cached preview with its Post Inspector.
+
 ## 2026-11-23 — Task #11 done: link previews, and "Software Engineer — Frontend"
 - Shared links now show a large preview card: Open Graph + `twitter:card` tags in the static `index.html` (preview
   bots don't run JS), `og:image` → `public/og-image.jpg` (1200×630, 70 KB): a mirrored frame of The Ink Tank with
