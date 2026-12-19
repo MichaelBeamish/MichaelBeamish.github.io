@@ -2,6 +2,11 @@
 
 Newest first. One entry per verified task or significant decision.
 
+## 2026-12-18 — Task #14 done: the résumé includes Lantern Cove
+- `public/resume.pdf` replaced, same address: Lantern Cove above The Ink Tank, and its tools in the skills. Still one page.
+- Checked before publishing: read in full, no phone number in the text or metadata, and every link points to the right place.
+- README checked: no change.
+
 ## 2026-12-18 — Task #13 done: Lantern Cove on the site
 - A full-width card under The Ink Tank, written for campground owners, with the demo's lake picture and links to the demo and the code; About now names it too, with its
   API and database. Recent projects are a list in `content.ts` (`RECENT_PROJECTS`), so the next one is only data.
