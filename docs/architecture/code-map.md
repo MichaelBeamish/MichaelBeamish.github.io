@@ -26,6 +26,7 @@
 | `src/env.d.ts` | Types the `VITE_*` variables the app reads (`VITE_CREATURE_WORLD_URL`, `VITE_LAST_UPDATED`) | — |
 | `src/assets/profile.webp` | The profile photo (480 px WebP; imported, so Vite gives it a hashed filename) | — |
 | `src/assets/lantern-cove.webp` | Banner for the Lantern Cove card (1280×480 WebP: the demo's home page picture, without its text) | — |
+| `src/assets/launch-lab.webp` | Banner for the Launch Lab card (1280×480 WebP: the owner's in-game screenshot, cropped to leave out the HUD) | — |
 | `src/assets/2019/` | Screenshots for the 2018–19 project cards (the demo videos' thumbnails, 640 px WebP; a friend's name blurred on `love-letter.webp`) | — |
 | `src/assets/fonts/` | Fredoka (headings; Latin subset, 30 KB woff2) and its license, `OFL.txt` — loaded by the `@font-face` in `src/App.vue` | — |
 | `src/screen.ts` | The screen's look as data (blur, tint, saturate) → CSS custom properties; where Creature World is | `CREATURE_WORLD_URL`, `ScreenLook`, `SCREEN`, `LIMITS`, `clampLook`, `screenStyle` |

@@ -2,6 +2,12 @@
 
 Newest first. One entry per verified task or significant decision.
 
+## 2026-12-19 — Task #16 done: Launch Lab on the site
+- A full-width card under Lantern Cove for the Halo: CE map, with the owner's screenshot (cropped to leave out the HUD) and links to
+  the YouTube demo and the code. It says plainly that Claude Code did nearly all of the building, and why it's here: it shows how the owner works with AI.
+- Verified: 18 tests; all five checks; the built page checked in Chrome (desktop width only).
+- README checked: no change.
+
 ## 2026-12-19 — Task #15 done: the résumé matches the current one
 - `public/resume.pdf` replaced, same address: the same résumé the owner sends to employers, without the phone number. New: reusable Vue
   components at Microchip, the job search agents project, earlier career and volunteer teaching, and skills split by where they were used. Still one page.
