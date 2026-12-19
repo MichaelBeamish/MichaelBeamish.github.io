@@ -8,6 +8,7 @@ import battleshipShot from './assets/2019/battleship.webp'
 import loveLetterShot from './assets/2019/love-letter.webp'
 import satelliteShot from './assets/2019/satellite.webp'
 import lanternCoveShot from './assets/lantern-cove.webp'
+import launchLabShot from './assets/launch-lab.webp'
 import profilePhoto from './assets/profile.webp'
 
 /** The icons `LinkIcon.vue` can draw. */
@@ -36,7 +37,7 @@ export interface Project {
   description: string
   stack: string[]
   links: Link[]
-  /** An invitation shown under the description. */
+  /** A highlighted line under the description: an invitation, or why the project is here. */
   challenge?: string
   /** A screenshot of the app (imported, so Vite hashes it) — always with `imageAlt`. */
   image?: string
@@ -127,6 +128,27 @@ export const RECENT_PROJECTS: Project[] = [
     image: lanternCoveShot,
     imageAlt:
       'An illustrated lake at sunset, with a tent on the shore and a lit lantern beside a wooden dock',
+  },
+  {
+    title: 'Launch Lab: an experiment in building with AI',
+    description:
+      "I've wanted to build this since I was 13: a Halo: Combat Evolved map where you climb floating islands by " +
+      'launching yourself with piles of grenades. The idea and the design are mine, but the code is not. I directed ' +
+      'Claude Code, which did nearly all of the building. That meant giving it very specific directions, ' +
+      'playtesting the results, and deciding what to change, keep, or cut. ' +
+      "I'd never modded Halo before, and learning the tools alone would have taken me weeks. This way, it took " +
+      'about two days. (An unofficial, non-commercial fan project, not affiliated with Microsoft.)',
+    challenge:
+      "Why it's here: it shows how I work with AI. I turned a rough idea into a clear plan, worked in small steps, " +
+      'tested each result in the game, and cut features to get it finished, all in a field that was new to me.',
+    stack: ['Claude Code', 'Halo: CE Mod Tools', 'HaloScript', 'Blender', 'PowerShell'],
+    links: [
+      { label: 'Watch the demo (1:10)', href: 'https://youtu.be/rS6AHDcpo3o', icon: 'play' },
+      { label: 'Code', href: 'https://github.com/MichaelBeamish/launch-lab', icon: 'github' },
+    ],
+    image: launchLabShot,
+    imageAlt:
+      'Floating islands with trees under a starry sky, seen from the ground beside a Warthog, with a pistol in hand',
   },
 ]
 
