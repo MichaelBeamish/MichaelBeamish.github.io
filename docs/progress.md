@@ -2,6 +2,12 @@
 
 Newest first. One entry per verified task or significant decision.
 
+## 2026-12-19 — Task #15 done: the résumé matches the current one
+- `public/resume.pdf` replaced, same address: the same résumé the owner sends to employers, without the phone number. New: reusable Vue
+  components at Microchip, the job search agents project, earlier career and volunteer teaching, and skills split by where they were used. Still one page.
+- Checked before publishing: read in full, no phone number in the text, links or metadata, and every link opens (LinkedIn blocks automatic checks, so its address was compared with the last version).
+- README checked: no change.
+
 ## 2026-12-18 — Task #14 done: the résumé includes Lantern Cove
 - `public/resume.pdf` replaced, same address: Lantern Cove above The Ink Tank, and its tools in the skills. Still one page.
 - Checked before publishing: read in full, no phone number in the text or metadata, and every link points to the right place.
