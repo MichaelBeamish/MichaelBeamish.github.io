@@ -2,6 +2,11 @@
 
 Newest first. One entry per verified task or significant decision.
 
+## 2026-12-19 — Task #17 done: Launch Lab's Steam link
+- The Launch Lab card links to its Steam Workshop page ("Play it on Steam"), between the demo video and the code.
+- The no-phone-number test skips Steam Workshop links: their 10-digit item ids looked like one. Proven still to catch a real number.
+- README checked: no change.
+
 ## 2026-12-19 — Task #16 done: Launch Lab on the site
 - A full-width card under Lantern Cove for the Halo: CE map, with the owner's screenshot (cropped to leave out the HUD) and links to
   the YouTube demo and the code. It says plainly that Claude Code did nearly all of the building, and why it's here: it shows how the owner works with AI.

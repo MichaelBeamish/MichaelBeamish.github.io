@@ -20,6 +20,7 @@ Status: `todo` · `planned` · `in-progress` · `done` · `dropped`. One task at
 | 14 | The public résumé includes Lantern Cove | done |
 | 15 | The public résumé matches the current developer résumé | done |
 | 16 | Launch Lab (the Halo map built with AI): a card under Lantern Cove, with the demo video | done |
+| 17 | Launch Lab card: a link to play it on the Steam Workshop | done |
 
 ### 1. Spike: the screen over Creature World — approved 2026-11-22
 Answer one question cheaply: **does the feel work?** A full-screen iframe of the live Creature World; a frosted,
