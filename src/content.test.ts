@@ -70,7 +70,11 @@ describe('portfolio content', () => {
 
   // The owner's rule: no phone number on the public site.
   it('contains no phone number', () => {
-    const everything = JSON.stringify(content)
+    // Steam Workshop item ids have 10 digits, like a phone number: only those exact links are left out.
+    const everything = JSON.stringify(content).replace(
+      /https:\/\/steamcommunity\.com\/sharedfiles\/filedetails\/\?id=\d+/g,
+      '',
+    )
     expect(everything).not.toMatch(/\(?\b\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}\b/)
   })
 })

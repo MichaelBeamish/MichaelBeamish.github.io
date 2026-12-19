@@ -144,6 +144,11 @@ export const RECENT_PROJECTS: Project[] = [
     stack: ['Claude Code', 'Halo: CE Mod Tools', 'HaloScript', 'Blender', 'PowerShell'],
     links: [
       { label: 'Watch the demo (1:10)', href: 'https://youtu.be/rS6AHDcpo3o', icon: 'play' },
+      {
+        label: 'Play it on Steam',
+        href: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3859245319',
+        icon: 'open',
+      },
       { label: 'Code', href: 'https://github.com/MichaelBeamish/launch-lab', icon: 'github' },
     ],
     image: launchLabShot,
