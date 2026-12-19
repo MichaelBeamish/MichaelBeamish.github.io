@@ -2,6 +2,12 @@
 
 Newest first. One entry per verified task or significant decision.
 
+## 2026-12-18 — Task #13 done: Lantern Cove on the site
+- A full-width card under The Ink Tank, written for campground owners, with the demo's lake picture and links to the demo and the code; About now names it too, with its
+  API and database. Recent projects are a list in `content.ts` (`RECENT_PROJECTS`), so the next one is only data.
+- The title stays "Frontend Software Engineer".
+- README checked: no change.
+
 ## 2026-12-07 — Task #12 done: copy edit, and "Frontend Software Engineer"
 - Every visible line reworded to read naturally: em dashes replaced by periods, commas, colons or parentheses;
   Oxford commas; straight apostrophes throughout; résumé-style bullets made consistent. No facts changed.

@@ -20,11 +20,12 @@
 | `src/main.ts` | Entry: mounts the Vue app | — |
 | `src/App.vue` | The shell: the Creature World iframe, the screen (sticky nav + `PortfolioPage`), the way back; Escape and focus handling; the dev-only tuning panel (lazy, never in production) | — |
 | `src/PortfolioPage.vue` | The portfolio itself: lays out `content.ts` (about, projects, experience, contact) and the footer ("Last updated", source link); the 2018–19 group is a collapsed `<details>`; Contact shows `EMAIL` with a Copy button (Clipboard API, `role="status"` announcement); emits `lift` from The Ink Tank card | — |
-| `src/content.ts` | Everything the site says, as data: profile, featured project, the 2018–19 projects, experience, education, contact | `ICON_NAMES`, `IconName`, `Link`, `Project`, `Job`, `PROFILE`, `FEATURED`, `EARLY_PROJECTS_INTRO`, `EARLY_PROJECTS`, `EXPERIENCE`, `EDUCATION`, `EMAIL`, `RESUME`, `SITE_SOURCE`, `CONTACT` |
+| `src/content.ts` | Everything the site says, as data: profile, featured project, recent projects, the 2018–19 projects, experience, education, contact | `ICON_NAMES`, `IconName`, `Link`, `Project`, `Job`, `PROFILE`, `FEATURED`, `RECENT_PROJECTS`, `EARLY_PROJECTS_INTRO`, `EARLY_PROJECTS`, `EXPERIENCE`, `EDUCATION`, `EMAIL`, `RESUME`, `SITE_SOURCE`, `CONTACT` |
 | `src/LinkIcon.vue` | The small inline SVG icons next to links and on the Copy button (`IconName`: github, linkedin, mail, play, open, copy, check, file); `aria-hidden`, colored by `currentColor` | — |
 | `src/lastUpdated.ts` | Formats the footer's "Last updated" date from the commit date the deploy passes in (`VITE_LAST_UPDATED`); `null` when absent (local builds) | `LastUpdated`, `formatLastUpdated` |
 | `src/env.d.ts` | Types the `VITE_*` variables the app reads (`VITE_CREATURE_WORLD_URL`, `VITE_LAST_UPDATED`) | — |
 | `src/assets/profile.webp` | The profile photo (480 px WebP; imported, so Vite gives it a hashed filename) | — |
+| `src/assets/lantern-cove.webp` | Banner for the Lantern Cove card (1280×480 WebP: the demo's home page picture, without its text) | — |
 | `src/assets/2019/` | Screenshots for the 2018–19 project cards (the demo videos' thumbnails, 640 px WebP; a friend's name blurred on `love-letter.webp`) | — |
 | `src/assets/fonts/` | Fredoka (headings; Latin subset, 30 KB woff2) and its license, `OFL.txt` — loaded by the `@font-face` in `src/App.vue` | — |
 | `src/screen.ts` | The screen's look as data (blur, tint, saturate) → CSS custom properties; where Creature World is | `CREATURE_WORLD_URL`, `ScreenLook`, `SCREEN`, `LIMITS`, `clampLook`, `screenStyle` |

@@ -7,6 +7,7 @@ import backpackShot from './assets/2019/backpack.webp'
 import battleshipShot from './assets/2019/battleship.webp'
 import loveLetterShot from './assets/2019/love-letter.webp'
 import satelliteShot from './assets/2019/satellite.webp'
+import lanternCoveShot from './assets/lantern-cove.webp'
 import profilePhoto from './assets/profile.webp'
 
 /** The icons `LinkIcon.vue` can draw. */
@@ -35,7 +36,7 @@ export interface Project {
   description: string
   stack: string[]
   links: Link[]
-  /** An invitation shown under the description (the featured project). */
+  /** An invitation shown under the description. */
   challenge?: string
   /** A screenshot of the app (imported, so Vite hashes it) — always with `imageAlt`. */
   image?: string
@@ -59,9 +60,10 @@ export const PROFILE = {
     "I build web apps that people enjoy using. I've been writing production Vue.js since 2019, mostly for " +
       "MicrochipDirect, Microchip Technology's online store. There I helped move the entire frontend from legacy " +
       '.NET to Vue, and I built its product comparison tool.',
-    "In 2022 I stepped away from software to raise my kids. Now I'm back. This site and The Ink Tank (the tide " +
-      'pool you can see behind this page) are my first projects since returning. I built them with Vue 3, strict ' +
-      'TypeScript, Vitest, and a pull-request workflow with CI, using Claude Code as my pair programmer.',
+    "In 2022 I stepped away from software to raise my kids. Now I'm back. My first projects since returning are this " +
+      'site, The Ink Tank (the tide pool you can see behind this page), and Lantern Cove (a campground booking demo ' +
+      'with its own API and database). I built them with Vue 3, strict TypeScript, Vitest, and a pull-request ' +
+      'workflow with CI, using Claude Code as my pair programmer.',
     "I'm open to frontend and full-stack roles, and I'm happy to work remotely or relocate.",
   ],
 }
@@ -87,6 +89,46 @@ export const FEATURED: Project = {
     { label: 'Code', href: 'https://github.com/MichaelBeamish/creature-world', icon: 'github' },
   ],
 }
+
+/** Projects since returning, shown as full-width cards under the featured one. */
+export const RECENT_PROJECTS: Project[] = [
+  {
+    title: 'Lantern Cove',
+    description:
+      'A demo I built to show campground owners what a modern website with built-in booking could do for them. ' +
+      'Guests search by date and camper length, pick their site on an interactive map, and can book several sites ' +
+      "at once. Owners see who's arriving and leaving today, every stay on a calendar, and searchable lists of " +
+      'reservations and guests. They can check people in or cancel a booking, even from a phone. The campground is ' +
+      "made up, but the demo doubles as a template: a real campground's map, sites, rates, and colors can be " +
+      'swapped in.',
+    challenge:
+      'Try both sides: book a site as a guest, then switch to "What you see" and find your booking as the owner.',
+    stack: [
+      'Vue 3',
+      'TypeScript',
+      'Tailwind CSS',
+      'Hono',
+      'Cloudflare Workers',
+      'PostgreSQL',
+      'Vitest',
+    ],
+    links: [
+      {
+        label: 'Open the demo',
+        href: 'https://lantern-cove.mikebeamish.workers.dev',
+        icon: 'open',
+      },
+      {
+        label: 'Code',
+        href: 'https://github.com/MichaelBeamish/campground-showcase',
+        icon: 'github',
+      },
+    ],
+    image: lanternCoveShot,
+    imageAlt:
+      'An illustrated lake at sunset, with a tent on the shore and a lit lantern beside a wooden dock',
+  },
+]
 
 export const EARLY_PROJECTS_INTRO =
   'I built these as a student at Galvanize, before my first software job and long before AI pair programmers. ' +
