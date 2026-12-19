@@ -11,6 +11,7 @@ import {
   EXPERIENCE,
   FEATURED,
   PROFILE,
+  RECENT_PROJECTS,
   RESUME,
   SITE_SOURCE,
 } from './content'
@@ -97,6 +98,41 @@ onBeforeUnmount(() => clearTimeout(resetTimer))
             <LinkIcon :name="link.icon" />
             {{ link.label
             }}<span class="sr-only"> — {{ FEATURED.title }} (opens in a new tab)</span>
+          </a>
+        </div>
+      </article>
+
+      <article
+        v-for="project in RECENT_PROJECTS"
+        :key="project.title"
+        class="card recent"
+        :aria-label="project.title"
+      >
+        <img
+          v-if="project.image"
+          :src="project.image"
+          :alt="project.imageAlt"
+          class="shot"
+          width="1280"
+          height="480"
+          loading="lazy"
+        />
+        <h3>{{ project.title }}</h3>
+        <p>{{ project.description }}</p>
+        <p v-if="project.challenge" class="challenge">{{ project.challenge }}</p>
+        <ul class="stack" aria-label="Built with">
+          <li v-for="tech in project.stack" :key="tech">{{ tech }}</li>
+        </ul>
+        <div class="links">
+          <a
+            v-for="link in project.links"
+            :key="link.href"
+            :href="link.href"
+            target="_blank"
+            rel="noopener"
+          >
+            <LinkIcon :name="link.icon" />
+            {{ link.label }}<span class="sr-only"> — {{ project.title }} (opens in a new tab)</span>
           </a>
         </div>
       </article>
@@ -292,6 +328,12 @@ h2::after {
 .featured {
   border-color: rgba(255, 233, 176, 0.45);
   box-shadow: 0 0 24px rgba(255, 233, 176, 0.08);
+}
+.recent {
+  margin-top: 20px;
+}
+.recent .shot {
+  aspect-ratio: 8 / 3; /* a banner, so the picture doesn't crowd out the words */
 }
 
 /* Sections rise gently into view as you scroll — pure CSS, tied to scroll position (scroll-driven animations).

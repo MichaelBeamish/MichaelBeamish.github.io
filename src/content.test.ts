@@ -8,11 +8,12 @@ import {
   FEATURED,
   ICON_NAMES,
   PROFILE,
+  RECENT_PROJECTS,
   RESUME,
   SITE_SOURCE,
 } from './content'
 
-const projects = [FEATURED, ...EARLY_PROJECTS]
+const projects = [FEATURED, ...RECENT_PROJECTS, ...EARLY_PROJECTS]
 const allLinks = [...projects.flatMap((p) => p.links), ...CONTACT, RESUME, SITE_SOURCE]
 
 describe('portfolio content', () => {
@@ -59,7 +60,7 @@ describe('portfolio content', () => {
     for (const p of projects.filter((p) => p.image)) {
       expect(p.imageAlt?.length ?? 0, p.title).toBeGreaterThan(10)
     }
-    expect(EARLY_PROJECTS.every((p) => p.image)).toBe(true)
+    expect([...RECENT_PROJECTS, ...EARLY_PROJECTS].every((p) => p.image)).toBe(true)
   })
 
   it('has a photo with alt text', () => {
